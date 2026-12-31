@@ -1,6 +1,6 @@
 module dynatrace.com/easytrade/aggregator-service
 
-go 1.24.5
+go 1.25.0
 
 require (
 	github.com/go-faker/faker/v4 v4.6.1
@@ -12,5 +12,5 @@ require (
 require (
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/sys v0.34.0 // indirect
-	golang.org/x/text v0.27.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
